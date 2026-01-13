@@ -1,0 +1,20 @@
+Column         -	Description
+LoanID         -	Unique identifier for each loan record (not used for modeling).
+Age            -	Age of the borrower in years.
+Income         -    Annual income of the borrower.
+LoanAmount     - 	Total principal amount of the loan.
+CreditScore	   -    Official credit bureau score representing creditworthiness.
+MonthsEmployed -	Total number of months the borrower has been employed.
+NumCreditLines -	Number of active credit lines held by the borrower.
+InterestRate   -	Interest rate applied to the loan.
+LoanTerm	   -    Loan duration in months.
+DTIRatio	   -    Debt-to-Income ratio, representing monthly debt obligations relative to monthly income.
+Education	   -     Highest education qualification of the borrower.
+EmploymentType -	 Type of employment (Full-time, Part-time, Self-employed, Unemployed).
+MaritalStatus  -	Marital status of the borrower.
+HasMortgage    -	Indicates whether the borrower currently has a mortgage loan.
+HasDependents  -	Indicates whether the borrower financially supports dependents.
+LoanPurpose	   -    Purpose for which the loan was taken.
+HasCoSigner    -	Indicates whether the loan has a co-signer or guarantor.
+Default	       -    Target variable indicating whether the borrower defaulted on the loan 
+                    (1 = Default, 0 = No Default).
